@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Upload Resume</title>
+</head>
+<body>
+
+<h2>Upload Resume</h2>
+
+<input type="file" id="resume" name="file" accept=".pdf,.doc,.docx">
+<button onclick="uploadResume()">Upload</button>
+
+<script>
+async function uploadResume() {
+    const fileInput = document.getElementById("resume");
+    const file = fileInput.files[0];
+
+    if (!file) {
+        alert("Please select a file first!");
+        return;
+    }
+
+    let formData = new FormData();
+    formData.append("file", file);
+
+    try {
+        console.log("✅ Upload triggered");
+
+        const response = await fetch("http://127.0.0.1:8000/upload", {
+            method: "POST",
+            body: formData
+        });
+
+        if (!response.ok) throw new Error("Upload failed");
+
+        const result = await response.json();
+        alert("✅ Upload Successful! Candidate ID: " + result.candidate_id);
+        console.log(result);
+
+    } catch (error) {
+        console.error("Upload error: ", error);
+        alert("❌ Upload Failed — Backend not reachable");
+    }
+}
+</script>
+
+</body>
+</html>

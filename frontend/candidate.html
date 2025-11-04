@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Candidate Details</title>
+<style>
+body {
+    font-family: Arial;
+    margin: 30px;
+}
+.container {
+    border: 1px solid #ddd;
+    padding: 20px;
+    width: 450px;
+    border-radius: 5px;
+    background: #fafafa;
+}
+button {
+    padding: 8px 12px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+button:hover {
+    background: #0056b3;
+}
+a.button-link {
+    display: inline-block;
+    padding: 8px 12px;
+    background: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+a.button-link:hover {
+    background: #1f7e34;
+}
+.small-text {
+    font-size: 13px;
+    color: #555;
+}
+</style>
+</head>
+<body>
+
+<h2>Candidate Details</h2>
+
+<div id="details" class="container">Loading...</div>
+
+<script>
+function getQueryParam(param) {
+    const urlParams = new URLSearchParams(window.location.search);
+    return urlParams.get(param);
+}
+
+async function loadCandidate() {
+    const id = getQueryParam("id");
+
+    if (!id) {
+        document.getElementById("details").innerHTML = "<h3>⚠ No candidate selected</h3>";
+        return;
+    }
+
+    const res = await fetch(`http://127.0.0.1:8000/candidate/${id}`);
+    const c = await res.json();
+
+    const div = document.getElementById("details");
+
+    if (c.error) {
+        div.innerHTML = "<h3>❌ Candidate not found</h3>";
+        return;
+    }
+
+    const resumeLink = c.resume_path 
+        ? `http://127.0.0.1:8000${c.resume_path}`
+        : null;
+
+    div.innerHTML = `
+        <p><strong>Name:</strong> ${c.name || "N/A"}</p>
+        <p><strong>Email:</strong> ${c.email || "N/A"}</p>
+        <p><strong>Phone:</strong> ${c.phone || "N/A"}</p>
+        <p><strong>Skills:</strong> ${(c.skills && c.skills.length > 0) ? c.skills.join(", ") : "N/A"}</p>
+        <p><strong>Experience:</strong> ${c.experience ?? "N/A"} years</p>
+
+        ${resumeLink 
+            ? `<p><a class="button-link" href="${resumeLink}" target="_blank">📄 View Resume</a></p>` 
+            : "<p><em>No resume file</em></p>"
+        }
+
+        ${c.raw_text_snippet 
+            ? `<p><strong>Extracted Preview:</strong><br><span class="small-text">${c.raw_text_snippet}</span></p>`
+            : ""
+        }
+
+        <br>
+        <button onclick="window.location.href='candidates.html'">⬅ Back</button>
+    `;
+}
+
+loadCandidate();
+</script>
+
+</body>
+</html>

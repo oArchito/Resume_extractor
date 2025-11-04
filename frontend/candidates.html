@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>All Candidates</title>
+<style>
+body {
+    font-family: Arial;
+    margin: 30px;
+}
+table {
+    border-collapse: collapse;
+    width: 90%;
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+th {
+    background: #f2f2f2;
+}
+tr:hover {
+    background: #e8f3ff;
+    cursor: pointer;
+}
+.view-btn {
+    background: #28a745;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+.view-btn:hover {
+    background: #1f7e34;
+}
+</style>
+</head>
+<body>
+
+<h2>Uploaded Candidates</h2>
+
+<table>
+<thead>
+<tr>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Skills</th>
+    <th>Experience (yrs)</th>
+    <th>Resume</th>
+</tr>
+</thead>
+<tbody id="candidateTable"></tbody>
+</table>
+
+<script>
+async function loadCandidates() {
+    const res = await fetch("http://127.0.0.1:8000/candidates");
+    const data = await res.json();
+
+    const table = document.getElementById("candidateTable");
+    table.innerHTML = "";
+
+    data.forEach(c => {
+        const resumeURL = c.resume_path ? `http://127.0.0.1:8000${c.resume_path}` : null;
+        table.innerHTML += `
+        <tr onclick="viewCandidate('${c.id}')">
+            <td>${c.name || "N/A"}</td>
+            <td>${c.email || "N/A"}</td>
+            <td>${(c.skills && c.skills.length) ? c.skills.join(", ") : "N/A"}</td>
+            <td>${c.experience ?? "N/A"}</td>
+            <td onclick="event.stopPropagation();">
+                ${resumeURL 
+                    ? `<a class="view-btn" href="${resumeURL}" target="_blank">📄 View</a>`
+                    : "—"}
+            </td>
+        </tr>`;
+    });
+}
+
+function viewCandidate(id) {
+    window.location.href = `candidate.html?id=${id}`;
+}
+
+loadCandidates();
+</script>
+
+</body>
+</html>

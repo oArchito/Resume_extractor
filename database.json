@@ -1,0 +1,286 @@
+[
+  {
+    "id": "b973d1f1-1a65-4820-ac09-20e88a0c9736",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "experience": 2
+  },
+  {
+    "id": "a7007ed1-11bd-43e4-8cae-940419dbc8df",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "experience": 2
+  },
+  {
+    "id": "01b815be-25a0-44ed-b72b-127c6bc4a446",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "experience": 2
+  },
+  {
+    "id": "9f0ac246-7779-45cd-9b58-c97dd090c6a1",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "experience": 2
+  },
+  {
+    "id": "7ddbad31-916c-45be-8cd8-245afe33129f",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "experience": 2
+  },
+  {
+    "id": "d81ffaf0-126a-4a8b-8faa-cf27c9188a05",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "experience": 2
+  },
+  {
+    "id": "ecd475c2-c37a-4008-9470-948c394f36ef",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "experience": 2
+  },
+  {
+    "id": "24bcf6e6-0327-44a0-ad7c-311f5dda8da0",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "experience": 2
+  },
+  {
+    "id": "aeaba814-3b81-4c81-9eca-41b6754c4df5",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "experience": 2
+  },
+  {
+    "id": "78b1ed7b-28c6-4f08-82c3-b8f0d32f1a8d",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "experience": 2
+  },
+  {
+    "id": "1e34efaa-2f92-469b-84a8-da3896dceadd",
+    "name": "Unknown",
+    "email": "define.architaggarwal661@gmail.comBachelorofTechnology",
+    "phone": "+91-6283257830",
+    "skills": [
+      "c",
+      "c++",
+      "css",
+      "git",
+      "html",
+      "java",
+      "javascript",
+      "mongodb",
+      "node",
+      "python",
+      "react",
+      "sql"
+    ],
+    "experience": null,
+    "resume_path": "/uploads/5fd96cb52cf245ac8459dc83cea9c7f4_ARCHIT_AGGARWAL_RESUME.pdf",
+    "raw_text_snippet": "ArchitAggarwal(cid:131)+91-6283257830RollNo.:102315253#define.architaggarwal661@gmail.comBachelorofTechnology#aaggarwal5_be23@thapar.eduElectronsandComputerEngineering§GithubThaparInstituteofEngineeringandTechnology,Patiala(cid:239)LinkedIn—LeetCodeEducation•ThaparInstituteofEngineeringandTechnology2023-PresentBachelorofElectronicsandComputerEngineeringCGPA:8.37•D.A.VPublicSchool,Amritsar2022-2023CouncilfortheIndianSchoolCertificateExaminations(ClassXII)Percentage:92.2%•D.A.VPublicSchool,Amritsar2020-2021CouncilfortheIndianSchoolCertificateExaminations(ClassX)Percentage:86%Experience•DeloitteAustraliaTechnologyJobSimulationonForageJuly,2025TechnologyJob–CompletedajobsimulationinvolvingdevelopmentandcodingWroteaproposalforcreatingadashboard.–Describedmyproposedarchitectureinplainlanguageensuringmyclientunderstoodhowitworksandhowcostswillbecalculatedforit.•CiscoIndiaInternship–ThaparInstituteofEngineeringandTechnologyJuly,2025JuniorCybersecurityAnalyst–Completedcybersecuritytrainingmodulescoveringthreatanalysis,networkdefense,andincidentresponse.–Practicedhands-onsimulationsincludingpacketanalysis,identifyingmaliciousactivity,andsecuringnetworkinfrastructure.–Gainedfoundationalknowledgeinsecuritypolicies,riskmanagement,andtheCIAtriad(Confidentiality,In-tegrity,Availability).PersonalProjects•CurrencyConverterJuly2025Convertthecurrencyinrealtime–TechStack:html,CSS,javascript–DevelopedaresponsivecurrencyconverterusingHTML,CSS,andJavaScript,enablingreal-timecurrencyex-changecalcula"
+  },
+  {
+    "id": "e78cc87a-0f27-462e-b57f-605b11e3863d",
+    "name": "Unknown",
+    "email": "define.architaggarwal661@gmail.comBachelorofTechnology",
+    "phone": "+91-6283257830",
+    "skills": [
+      "c",
+      "c++",
+      "css",
+      "git",
+      "html",
+      "java",
+      "javascript",
+      "mongodb",
+      "node",
+      "python",
+      "react",
+      "sql"
+    ],
+    "experience": null,
+    "resume_path": "/uploads/ef930df7f54f43a584f7bd9beebd57a8_ARCHIT_AGGARWAL_RESUME.pdf",
+    "raw_text_snippet": "ArchitAggarwal(cid:131)+91-6283257830RollNo.:102315253#define.architaggarwal661@gmail.comBachelorofTechnology#aaggarwal5_be23@thapar.eduElectronsandComputerEngineering§GithubThaparInstituteofEngineeringandTechnology,Patiala(cid:239)LinkedIn—LeetCodeEducation•ThaparInstituteofEngineeringandTechnology2023-PresentBachelorofElectronicsandComputerEngineeringCGPA:8.37•D.A.VPublicSchool,Amritsar2022-2023CouncilfortheIndianSchoolCertificateExaminations(ClassXII)Percentage:92.2%•D.A.VPublicSchool,Amritsar2020-2021CouncilfortheIndianSchoolCertificateExaminations(ClassX)Percentage:86%Experience•DeloitteAustraliaTechnologyJobSimulationonForageJuly,2025TechnologyJob–CompletedajobsimulationinvolvingdevelopmentandcodingWroteaproposalforcreatingadashboard.–Describedmyproposedarchitectureinplainlanguageensuringmyclientunderstoodhowitworksandhowcostswillbecalculatedforit.•CiscoIndiaInternship–ThaparInstituteofEngineeringandTechnologyJuly,2025JuniorCybersecurityAnalyst–Completedcybersecuritytrainingmodulescoveringthreatanalysis,networkdefense,andincidentresponse.–Practicedhands-onsimulationsincludingpacketanalysis,identifyingmaliciousactivity,andsecuringnetworkinfrastructure.–Gainedfoundationalknowledgeinsecuritypolicies,riskmanagement,andtheCIAtriad(Confidentiality,In-tegrity,Availability).PersonalProjects•CurrencyConverterJuly2025Convertthecurrencyinrealtime–TechStack:html,CSS,javascript–DevelopedaresponsivecurrencyconverterusingHTML,CSS,andJavaScript,enablingreal-timecurrencyex-changecalcula"
+  },
+  {
+    "id": "0013097a-917e-4c68-8122-5f5ed65c0a1c",
+    "name": "Unknown",
+    "email": "define.architaggarwal661@gmail.comBachelorofTechnology",
+    "phone": "+91-6283257830",
+    "skills": [
+      "c",
+      "c++",
+      "css",
+      "git",
+      "html",
+      "java",
+      "javascript",
+      "mongodb",
+      "node",
+      "python",
+      "react",
+      "sql"
+    ],
+    "experience": null,
+    "resume_path": "/uploads/b779bed0a1a44daeb75a591011ae950e_ARCHIT_AGGARWAL_RESUME.pdf",
+    "raw_text_snippet": "ArchitAggarwal(cid:131)+91-6283257830RollNo.:102315253#define.architaggarwal661@gmail.comBachelorofTechnology#aaggarwal5_be23@thapar.eduElectronsandComputerEngineering§GithubThaparInstituteofEngineeringandTechnology,Patiala(cid:239)LinkedIn—LeetCodeEducation•ThaparInstituteofEngineeringandTechnology2023-PresentBachelorofElectronicsandComputerEngineeringCGPA:8.37•D.A.VPublicSchool,Amritsar2022-2023CouncilfortheIndianSchoolCertificateExaminations(ClassXII)Percentage:92.2%•D.A.VPublicSchool,Amritsar2020-2021CouncilfortheIndianSchoolCertificateExaminations(ClassX)Percentage:86%Experience•DeloitteAustraliaTechnologyJobSimulationonForageJuly,2025TechnologyJob–CompletedajobsimulationinvolvingdevelopmentandcodingWroteaproposalforcreatingadashboard.–Describedmyproposedarchitectureinplainlanguageensuringmyclientunderstoodhowitworksandhowcostswillbecalculatedforit.•CiscoIndiaInternship–ThaparInstituteofEngineeringandTechnologyJuly,2025JuniorCybersecurityAnalyst–Completedcybersecuritytrainingmodulescoveringthreatanalysis,networkdefense,andincidentresponse.–Practicedhands-onsimulationsincludingpacketanalysis,identifyingmaliciousactivity,andsecuringnetworkinfrastructure.–Gainedfoundationalknowledgeinsecuritypolicies,riskmanagement,andtheCIAtriad(Confidentiality,In-tegrity,Availability).PersonalProjects•CurrencyConverterJuly2025Convertthecurrencyinrealtime–TechStack:html,CSS,javascript–DevelopedaresponsivecurrencyconverterusingHTML,CSS,andJavaScript,enablingreal-timecurrencyex-changecalcula"
+  },
+  {
+    "id": "9d6e29eb-d590-4237-90d4-86b9442f8fec",
+    "name": "Unknown",
+    "email": "define.architaggarwal661@gmail.comBachelorofTechnology",
+    "phone": "+91-6283257830",
+    "skills": [
+      "c",
+      "c++",
+      "css",
+      "git",
+      "html",
+      "java",
+      "javascript",
+      "mongodb",
+      "node",
+      "python",
+      "react",
+      "sql"
+    ],
+    "experience": null,
+    "resume_path": "/uploads/4488f3962cb34d458149886a05ad102e_ARCHIT_AGGARWAL_RESUME.pdf",
+    "raw_text_snippet": "ArchitAggarwal(cid:131)+91-6283257830RollNo.:102315253#define.architaggarwal661@gmail.comBachelorofTechnology#aaggarwal5_be23@thapar.eduElectronsandComputerEngineering§GithubThaparInstituteofEngineeringandTechnology,Patiala(cid:239)LinkedIn—LeetCodeEducation•ThaparInstituteofEngineeringandTechnology2023-PresentBachelorofElectronicsandComputerEngineeringCGPA:8.37•D.A.VPublicSchool,Amritsar2022-2023CouncilfortheIndianSchoolCertificateExaminations(ClassXII)Percentage:92.2%•D.A.VPublicSchool,Amritsar2020-2021CouncilfortheIndianSchoolCertificateExaminations(ClassX)Percentage:86%Experience•DeloitteAustraliaTechnologyJobSimulationonForageJuly,2025TechnologyJob–CompletedajobsimulationinvolvingdevelopmentandcodingWroteaproposalforcreatingadashboard.–Describedmyproposedarchitectureinplainlanguageensuringmyclientunderstoodhowitworksandhowcostswillbecalculatedforit.•CiscoIndiaInternship–ThaparInstituteofEngineeringandTechnologyJuly,2025JuniorCybersecurityAnalyst–Completedcybersecuritytrainingmodulescoveringthreatanalysis,networkdefense,andincidentresponse.–Practicedhands-onsimulationsincludingpacketanalysis,identifyingmaliciousactivity,andsecuringnetworkinfrastructure.–Gainedfoundationalknowledgeinsecuritypolicies,riskmanagement,andtheCIAtriad(Confidentiality,In-tegrity,Availability).PersonalProjects•CurrencyConverterJuly2025Convertthecurrencyinrealtime–TechStack:html,CSS,javascript–DevelopedaresponsivecurrencyconverterusingHTML,CSS,andJavaScript,enablingreal-timecurrencyex-changecalcula"
+  },
+  {
+    "id": "bedfaf86-1978-43c5-8105-5e24ba4b85bf",
+    "name": "Unknown",
+    "email": "define.architaggarwal661@gmail.comBachelorofTechnology",
+    "phone": "+91-6283257830",
+    "skills": [
+      "c",
+      "c++",
+      "css",
+      "git",
+      "html",
+      "java",
+      "javascript",
+      "mongodb",
+      "node",
+      "python",
+      "react",
+      "sql"
+    ],
+    "experience": null,
+    "resume_path": "/uploads/b70c15e3aada4f60aae294b49751ae98_ARCHIT_AGGARWAL_RESUME.pdf",
+    "raw_text_snippet": "ArchitAggarwal(cid:131)+91-6283257830RollNo.:102315253#define.architaggarwal661@gmail.comBachelorofTechnology#aaggarwal5_be23@thapar.eduElectronsandComputerEngineering§GithubThaparInstituteofEngineeringandTechnology,Patiala(cid:239)LinkedIn—LeetCodeEducation•ThaparInstituteofEngineeringandTechnology2023-PresentBachelorofElectronicsandComputerEngineeringCGPA:8.37•D.A.VPublicSchool,Amritsar2022-2023CouncilfortheIndianSchoolCertificateExaminations(ClassXII)Percentage:92.2%•D.A.VPublicSchool,Amritsar2020-2021CouncilfortheIndianSchoolCertificateExaminations(ClassX)Percentage:86%Experience•DeloitteAustraliaTechnologyJobSimulationonForageJuly,2025TechnologyJob–CompletedajobsimulationinvolvingdevelopmentandcodingWroteaproposalforcreatingadashboard.–Describedmyproposedarchitectureinplainlanguageensuringmyclientunderstoodhowitworksandhowcostswillbecalculatedforit.•CiscoIndiaInternship–ThaparInstituteofEngineeringandTechnologyJuly,2025JuniorCybersecurityAnalyst–Completedcybersecuritytrainingmodulescoveringthreatanalysis,networkdefense,andincidentresponse.–Practicedhands-onsimulationsincludingpacketanalysis,identifyingmaliciousactivity,andsecuringnetworkinfrastructure.–Gainedfoundationalknowledgeinsecuritypolicies,riskmanagement,andtheCIAtriad(Confidentiality,In-tegrity,Availability).PersonalProjects•CurrencyConverterJuly2025Convertthecurrencyinrealtime–TechStack:html,CSS,javascript–DevelopedaresponsivecurrencyconverterusingHTML,CSS,andJavaScript,enablingreal-timecurrencyex-changecalcula"
+  },
+  {
+    "id": "0e71ee37-fdeb-443a-9ec5-a9b405439de6",
+    "name": "Unknown",
+    "email": "define.architaggarwal661@gmail.comBachelorofTechnology",
+    "phone": "+91-6283257830",
+    "skills": [
+      "c",
+      "c++",
+      "css",
+      "git",
+      "html",
+      "java",
+      "javascript",
+      "mongodb",
+      "node",
+      "python",
+      "react",
+      "sql"
+    ],
+    "experience": null,
+    "resume_path": "/uploads/5218e40fa8854338825a63db922958df_ARCHIT_AGGARWAL_RESUME.pdf",
+    "raw_text_snippet": "ArchitAggarwal(cid:131)+91-6283257830RollNo.:102315253#define.architaggarwal661@gmail.comBachelorofTechnology#aaggarwal5_be23@thapar.eduElectronsandComputerEngineering§GithubThaparInstituteofEngineeringandTechnology,Patiala(cid:239)LinkedIn—LeetCodeEducation•ThaparInstituteofEngineeringandTechnology2023-PresentBachelorofElectronicsandComputerEngineeringCGPA:8.37•D.A.VPublicSchool,Amritsar2022-2023CouncilfortheIndianSchoolCertificateExaminations(ClassXII)Percentage:92.2%•D.A.VPublicSchool,Amritsar2020-2021CouncilfortheIndianSchoolCertificateExaminations(ClassX)Percentage:86%Experience•DeloitteAustraliaTechnologyJobSimulationonForageJuly,2025TechnologyJob–CompletedajobsimulationinvolvingdevelopmentandcodingWroteaproposalforcreatingadashboard.–Describedmyproposedarchitectureinplainlanguageensuringmyclientunderstoodhowitworksandhowcostswillbecalculatedforit.•CiscoIndiaInternship–ThaparInstituteofEngineeringandTechnologyJuly,2025JuniorCybersecurityAnalyst–Completedcybersecuritytrainingmodulescoveringthreatanalysis,networkdefense,andincidentresponse.–Practicedhands-onsimulationsincludingpacketanalysis,identifyingmaliciousactivity,andsecuringnetworkinfrastructure.–Gainedfoundationalknowledgeinsecuritypolicies,riskmanagement,andtheCIAtriad(Confidentiality,In-tegrity,Availability).PersonalProjects•CurrencyConverterJuly2025Convertthecurrencyinrealtime–TechStack:html,CSS,javascript–DevelopedaresponsivecurrencyconverterusingHTML,CSS,andJavaScript,enablingreal-timecurrencyex-changecalcula"
+  },
+  {
+    "id": "1522c9c8-fc3b-4f03-acd4-dbcc146a2a63",
+    "name": "Unknown",
+    "email": "define.architaggarwal661@gmail.comBachelorofTechnology",
+    "phone": "+91-6283257830",
+    "skills": [
+      "c",
+      "c++",
+      "css",
+      "git",
+      "html",
+      "java",
+      "javascript",
+      "mongodb",
+      "node",
+      "python",
+      "react",
+      "sql"
+    ],
+    "experience": null,
+    "resume_path": "/uploads/358730d1b49b40e09d7c938903e58e64_ARCHIT_AGGARWAL_RESUME.pdf",
+    "raw_text_snippet": "ArchitAggarwal(cid:131)+91-6283257830RollNo.:102315253#define.architaggarwal661@gmail.comBachelorofTechnology#aaggarwal5_be23@thapar.eduElectronsandComputerEngineering§GithubThaparInstituteofEngineeringandTechnology,Patiala(cid:239)LinkedIn—LeetCodeEducation•ThaparInstituteofEngineeringandTechnology2023-PresentBachelorofElectronicsandComputerEngineeringCGPA:8.37•D.A.VPublicSchool,Amritsar2022-2023CouncilfortheIndianSchoolCertificateExaminations(ClassXII)Percentage:92.2%•D.A.VPublicSchool,Amritsar2020-2021CouncilfortheIndianSchoolCertificateExaminations(ClassX)Percentage:86%Experience•DeloitteAustraliaTechnologyJobSimulationonForageJuly,2025TechnologyJob–CompletedajobsimulationinvolvingdevelopmentandcodingWroteaproposalforcreatingadashboard.–Describedmyproposedarchitectureinplainlanguageensuringmyclientunderstoodhowitworksandhowcostswillbecalculatedforit.•CiscoIndiaInternship–ThaparInstituteofEngineeringandTechnologyJuly,2025JuniorCybersecurityAnalyst–Completedcybersecuritytrainingmodulescoveringthreatanalysis,networkdefense,andincidentresponse.–Practicedhands-onsimulationsincludingpacketanalysis,identifyingmaliciousactivity,andsecuringnetworkinfrastructure.–Gainedfoundationalknowledgeinsecuritypolicies,riskmanagement,andtheCIAtriad(Confidentiality,In-tegrity,Availability).PersonalProjects•CurrencyConverterJuly2025Convertthecurrencyinrealtime–TechStack:html,CSS,javascript–DevelopedaresponsivecurrencyconverterusingHTML,CSS,andJavaScript,enablingreal-timecurrencyex-changecalcula"
+  },
+  {
+    "id": "68421f70-6a8a-4fb5-a1b2-37d6fb8e1ac3",
+    "name": "Unknown",
+    "email": "define.architaggarwal661@gmail.comBachelorofTechnology",
+    "phone": "+91-6283257830",
+    "skills": [
+      "c",
+      "c++",
+      "css",
+      "git",
+      "html",
+      "java",
+      "javascript",
+      "mongodb",
+      "node",
+      "python",
+      "react",
+      "sql"
+    ],
+    "experience": null,
+    "resume_path": "/uploads/5bfd452bb1e846b282c3bcf4f5ed2187_ARCHIT_AGGARWAL_RESUME.pdf",
+    "raw_text_snippet": "ArchitAggarwal(cid:131)+91-6283257830RollNo.:102315253#define.architaggarwal661@gmail.comBachelorofTechnology#aaggarwal5_be23@thapar.eduElectronsandComputerEngineering§GithubThaparInstituteofEngineeringandTechnology,Patiala(cid:239)LinkedIn—LeetCodeEducation•ThaparInstituteofEngineeringandTechnology2023-PresentBachelorofElectronicsandComputerEngineeringCGPA:8.37•D.A.VPublicSchool,Amritsar2022-2023CouncilfortheIndianSchoolCertificateExaminations(ClassXII)Percentage:92.2%•D.A.VPublicSchool,Amritsar2020-2021CouncilfortheIndianSchoolCertificateExaminations(ClassX)Percentage:86%Experience•DeloitteAustraliaTechnologyJobSimulationonForageJuly,2025TechnologyJob–CompletedajobsimulationinvolvingdevelopmentandcodingWroteaproposalforcreatingadashboard.–Describedmyproposedarchitectureinplainlanguageensuringmyclientunderstoodhowitworksandhowcostswillbecalculatedforit.•CiscoIndiaInternship–ThaparInstituteofEngineeringandTechnologyJuly,2025JuniorCybersecurityAnalyst–Completedcybersecuritytrainingmodulescoveringthreatanalysis,networkdefense,andincidentresponse.–Practicedhands-onsimulationsincludingpacketanalysis,identifyingmaliciousactivity,andsecuringnetworkinfrastructure.–Gainedfoundationalknowledgeinsecuritypolicies,riskmanagement,andtheCIAtriad(Confidentiality,In-tegrity,Availability).PersonalProjects•CurrencyConverterJuly2025Convertthecurrencyinrealtime–TechStack:html,CSS,javascript–DevelopedaresponsivecurrencyconverterusingHTML,CSS,andJavaScript,enablingreal-timecurrencyex-changecalcula"
+  }
+]
